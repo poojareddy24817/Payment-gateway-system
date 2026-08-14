@@ -59,7 +59,7 @@ payment-gateway-system-project/
 ### 2️⃣ Clone the Repository
 
 ```bash
-git clone <your-github-repo-url>
+git clone https://github.com/poojareddy24817/Payment-gateway-system.git
 cd payment-gateway-system-project
 
 ```
